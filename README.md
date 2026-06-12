@@ -4,14 +4,9 @@ End-to-End Wind Energy Analytics Project
 ETL • Wind Resource Assessment • Machine Learning Forecasting • Energy Impact Analysis • Dashboard Development
 
 
-
  Overview
 
-
-
 This project develops an end-to-end analytics solution for wind resource assessment, wind speed forecasting, and energy impact evaluation using real meteorological measurements collected during a wind monitoring campaign.
-
-
 
 The workflow integrates data engineering, exploratory analysis, machine learning, and energy analytics to transform raw wind measurements into actionable information for renewable energy decision-making.
 
@@ -21,52 +16,36 @@ The project follows a complete analytics lifecycle:
 
 
 Raw Measurements
-
     ↓
-
 Data Engineering
-
     ↓
-
 Quality Control
-
     ↓
-
 Wind Resource Assessment
-
     ↓
-
 Feature Engineering
-
     ↓
-
 Machine Learning Forecasting
-
     ↓
-
 Energy Impact Evaluation
-
     ↓
-
 Interactive Dashboard
 
-==============================================
+=====================================================
 
  ~ Project Snapshot ~
 
-
 Forecasting Model Performance
 
-[Model Comparison](assets/6.5\_comparacion\_modelos.png)
-
+[Model Comparison] (assets/6.5\_comparacion\_modelos.png)
 
 Energy Impact Assessment
 
 [Business Metrics](assets/7.5\_metricas\_clave.png)
 
+=====================================================
 
  Business Problem
-
 
 Wind energy projects rely on accurate wind speed estimation for:
 
@@ -80,59 +59,38 @@ Wind energy projects rely on accurate wind speed estimation for:
 
 * Investment decision support
 
-
-
 Forecast errors in wind speed propagate directly into energy production estimates, potentially affecting planning and operational decisions.
-
 
 This project investigates whether machine learning models can improve wind speed forecasting accuracy and whether those improvements translate into measurable energy benefits.
 
-=================================================================
-
+=====================================================
 
 Project Objectives
 
-
-
 The project was designed around five main objectives.
-
 
  1. Data Engineering
 
-
 Build a reproducible pipeline to ingest, clean, validate, and consolidate meteorological measurements from multiple sources.
-
 
  2. Wind Resource Characterization
 
-
-
 Analyze the wind regime through climatological and statistical methods to understand resource behavior and variability.
-
 
  3. Wind Speed Forecasting
 
-
-
 Develop and evaluate machine learning models capable of predicting future wind speed values.
-
 
  4. Energy Impact Assessment
 
-
-
 Convert forecast errors into energy metrics to quantify their practical impact on annual energy production.
 
-
  5. Decision Support
-
-
 
 Communicate findings through business-oriented metrics and an interactive dashboard.
 
 
-=============================================================
-
+=====================================================
 
  Project Highlights
 
@@ -156,10 +114,9 @@ Communicate findings through business-oriented metrics and an interactive dashbo
 
 * Interactive Streamlit dashboard
 
-===========================================================
+=====================================================
 
 Skills Demonstrated
-
 
  Data Engineering
 
@@ -175,8 +132,6 @@ Skills Demonstrated
 
 * Parquet-Based Data Architecture
 
-
-
  Data Analysis
 
 * Exploratory Data Analysis (EDA)
@@ -191,10 +146,7 @@ Skills Demonstrated
 
 * Statistical Distribution Analysis
 
-
-
  Machine Learning
-
 
 * Feature Engineering
 
@@ -210,8 +162,6 @@ Skills Demonstrated
 
 * Residual Analysis
 
-
-
  Energy Analytics
 
 * Power Curve Modeling
@@ -226,8 +176,6 @@ Skills Demonstrated
 
 * Business-Oriented Metrics
 
-
-
  Data Visualization
 
 * Technical Reporting
@@ -238,60 +186,40 @@ Skills Demonstrated
 
 * Scientific Visualization
 
+=====================================================
 
-================================================================
  Project Architecture
 
 Raw Wind Measurements
-
       │
       ▼
-
 ETL Pipeline
-
       │
       ▼
-
 Data Quality Control
-
       │
       ▼
-
 Wind Resource Assessment
-
       │
       ▼
-
-
 Feature Engineering
-
       │
       ▼
-
 Machine Learning Models
-
       │
       ▼
-
-
 Energy Impact Evaluation
-
       │
       ▼
-
 Interactive Dashboard
 
+=====================================================
 
-
-==============================================================
 Key Results
-
 
 Forecasting Performance
 
 The forecasting framework was evaluated using a strict temporal validation strategy.
-
-
 
 Models evaluated:
 
@@ -300,7 +228,6 @@ Models evaluated:
 * Ridge Regression
 
 * Random Forest Regression
-
 
 
 Performance was assessed using:
@@ -313,7 +240,7 @@ Performance was assessed using:
 
 * Skill Score
 
-
+=====================================================
 
  Energy Impact Assessment
 
@@ -339,22 +266,23 @@ The analysis demonstrates that improvements in wind speed forecasting can produc
 Model Comparison
 
 
-[Model Comparison](assets/6.5\_comparacion\_modelos.png)
+[Model Comparison] (assets/6.5\_comparacion\_modelos.png)
 
 Energy Accumulation
 
-[Energy Accumulation](assets/7.2\_energia\_acumulada.png)
+[Energy Accumulation] (assets/7.2\_energia\_acumulada.png)
 
 
  Wind Regime Analysis
 
-[Wind Regime Analysis](assets/7.4\_analisis\_regimenes.png)
+[Wind Regime Analysis] (assets/7.4\_analisis\_regimenes.png)
 
 Business Metrics
 
-[Business Metrics](assets/7.5\_metricas\_clave.png)
+[Business Metrics] (assets/7.5\_metricas\_clave.png)
 
-================================================================= 
+=====================================================
+ 
 Technologies
 
  Programming
@@ -385,7 +313,7 @@ Visualization
 
 * JSON
 
-====================================================================
+=====================================================
  Development Tools
 
 * Git
@@ -393,53 +321,34 @@ Visualization
 * GitHub
 
 * VS Code
-
-
+=====================================================
  Repository Structure
-
 
 17-avatar-mlv1/
 
 
 ├── src/
-
 │   ├── ETLPRO/
-
 │   ├── EDA/
-
 │   └── ML/
-
 │
-
 ├── dashboard/
-
 │
-
 ├── reports/
-
 │
-
 ├── assets/
-
 │
-
 ├── requirements.txt
-
 │
-
 ├── run\_project.py
-
 │
-
 └── README.md
 
  Dashboard
 
 The project includes an interactive Streamlit dashboard designed to communicate results to both technical and business audiences.
 
-
 Dashboard sections:
-
 
 1\. Executive Summary
 
@@ -453,6 +362,7 @@ Dashboard sections:
 
 6\. Decision Support
 
+=====================================================
 
  Reproducibility
 
@@ -482,13 +392,11 @@ python run\_project.py --dashboard
 
 python run\_project.py --pipeline
 
+=====================================================
 
-====================================================================
  Key Takeaway
 
-
 This project demonstrates how an end-to-end analytics workflow can transform raw meteorological measurements into energy-oriented insights by combining data engineering, wind resource assessment, machine learning forecasting, and energy impact evaluation.
-
 
 The focus is not only on predictive accuracy, but on understanding the practical implications of forecast errors in terms of energy production and engineering decision-making.
 
