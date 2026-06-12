@@ -1,16 +1,11 @@
-\# End-to-End Wind Energy Analytics Project
+End-to-End Wind Energy Analytics Project
+
+
+ETL • Wind Resource Assessment • Machine Learning Forecasting • Energy Impact Analysis • Dashboard Development
 
 
 
-\*\*ETL • Wind Resource Assessment • Machine Learning Forecasting • Energy Impact Analysis • Dashboard Development\*\*
-
-
-
-\---
-
-
-
-\## Overview
+ Overview
 
 
 
@@ -20,351 +15,279 @@ This project develops an end-to-end analytics solution for wind resource assessm
 
 The workflow integrates data engineering, exploratory analysis, machine learning, and energy analytics to transform raw wind measurements into actionable information for renewable energy decision-making.
 
-
+=====================================================
 
 The project follows a complete analytics lifecycle:
 
 
-
-```text
-
 Raw Measurements
 
-&#x20;     ↓
+    ↓
 
 Data Engineering
 
-&#x20;     ↓
+    ↓
 
 Quality Control
 
-&#x20;     ↓
+    ↓
 
 Wind Resource Assessment
 
-&#x20;     ↓
+    ↓
 
 Feature Engineering
 
-&#x20;     ↓
+    ↓
 
 Machine Learning Forecasting
 
-&#x20;     ↓
+    ↓
 
 Energy Impact Evaluation
 
-&#x20;     ↓
+    ↓
 
 Interactive Dashboard
 
-```
+==============================================
+
+ ~ Project Snapshot ~
 
 
+Forecasting Model Performance
 
-\---
-
-
-
-\## Project Snapshot
+[Model Comparison](assets/6.5\_comparacion\_modelos.png)
 
 
+Energy Impact Assessment
 
-\### Forecasting Model Performance
-
-
-
-!\[Model Comparison](assets/6.5\_comparacion\_modelos.png)
+[Business Metrics](assets/7.5\_metricas\_clave.png)
 
 
-
-\### Energy Impact Assessment
-
-
-
-!\[Business Metrics](assets/7.5\_metricas\_clave.png)
-
-
-
-\---
-
-
-
-\## Business Problem
-
+ Business Problem
 
 
 Wind energy projects rely on accurate wind speed estimation for:
 
+* Energy production forecasting
 
+* Resource assessment
 
-\* Energy production forecasting
+* Turbine performance evaluation
 
-\* Resource assessment
+* Operational planning
 
-\* Turbine performance evaluation
-
-\* Operational planning
-
-\* Investment decision support
+* Investment decision support
 
 
 
 Forecast errors in wind speed propagate directly into energy production estimates, potentially affecting planning and operational decisions.
 
 
-
 This project investigates whether machine learning models can improve wind speed forecasting accuracy and whether those improvements translate into measurable energy benefits.
 
+=================================================================
 
 
-\---
-
-
-
-\## Project Objectives
+Project Objectives
 
 
 
 The project was designed around five main objectives.
 
 
-
-\### 1. Data Engineering
-
+ 1. Data Engineering
 
 
 Build a reproducible pipeline to ingest, clean, validate, and consolidate meteorological measurements from multiple sources.
 
 
-
-\### 2. Wind Resource Characterization
+ 2. Wind Resource Characterization
 
 
 
 Analyze the wind regime through climatological and statistical methods to understand resource behavior and variability.
 
 
-
-\### 3. Wind Speed Forecasting
+ 3. Wind Speed Forecasting
 
 
 
 Develop and evaluate machine learning models capable of predicting future wind speed values.
 
 
-
-\### 4. Energy Impact Assessment
+ 4. Energy Impact Assessment
 
 
 
 Convert forecast errors into energy metrics to quantify their practical impact on annual energy production.
 
 
-
-\### 5. Decision Support
+ 5. Decision Support
 
 
 
 Communicate findings through business-oriented metrics and an interactive dashboard.
 
 
+=============================================================
 
-\---
 
+ Project Highlights
 
+* Multi-stage ETL architecture
 
-\## Project Highlights
+* Automated data quality auditing
 
+* Multi-year meteorological dataset
 
+* Wind resource characterization
 
-\* Multi-stage ETL architecture
+* Vertical wind profile analysis
 
-\* Automated data quality auditing
+* Temporal feature engineering
 
-\* Multi-year meteorological dataset
+* Machine learning forecasting models
 
-\* Wind resource characterization
+* Energy-based model evaluation
 
-\* Vertical wind profile analysis
+* Regime-dependent performance analysis
 
-\* Temporal feature engineering
+* Interactive Streamlit dashboard
 
-\* Machine learning forecasting models
+===========================================================
 
-\* Energy-based model evaluation
+Skills Demonstrated
 
-\* Regime-dependent performance analysis
 
-\* Interactive Streamlit dashboard
+ Data Engineering
 
+* ETL Pipeline Design
 
+* Data Cleaning and Transformation
 
-\---
+* Data Validation
 
+* Data Quality Auditing
 
+* Reproducible Workflows
 
-\## Skills Demonstrated
+* Parquet-Based Data Architecture
 
 
 
-\### Data Engineering
+ Data Analysis
 
+* Exploratory Data Analysis (EDA)
 
+* Wind Resource Assessment
 
-\* ETL Pipeline Design
+* Climatological Analysis
 
-\* Data Cleaning and Transformation
+* Temporal Pattern Analysis
 
-\* Data Validation
+* Wind Regime Characterization
 
-\* Data Quality Auditing
+* Statistical Distribution Analysis
 
-\* Reproducible Workflows
 
-\* Parquet-Based Data Architecture
 
+ Machine Learning
 
 
-\### Data Analysis
+* Feature Engineering
 
+* Temporal Train/Test Splitting
 
+* Baseline Persistence Modeling
 
-\* Exploratory Data Analysis (EDA)
+* Ridge Regression
 
-\* Wind Resource Assessment
+* Random Forest Regression
 
-\* Climatological Analysis
+* Model Evaluation and Comparison
 
-\* Temporal Pattern Analysis
+* Residual Analysis
 
-\* Wind Regime Characterization
 
-\* Statistical Distribution Analysis
 
+ Energy Analytics
 
+* Power Curve Modeling
 
-\### Machine Learning
+* Energy Production Estimation
 
+* Annual Energy Production (AEP) Analysis
 
+* Forecast Error Quantification
 
-\* Feature Engineering
+* Wind Regime Impact Assessment
 
-\* Temporal Train/Test Splitting
+* Business-Oriented Metrics
 
-\* Baseline Persistence Modeling
 
-\* Ridge Regression
 
-\* Random Forest Regression
+ Data Visualization
 
-\* Model Evaluation and Comparison
+* Technical Reporting
 
-\* Residual Analysis
+* Executive Reporting
 
+* Interactive Dashboard Development
 
+* Scientific Visualization
 
-\### Energy Analytics
 
-
-
-\* Power Curve Modeling
-
-\* Energy Production Estimation
-
-\* Annual Energy Production (AEP) Analysis
-
-\* Forecast Error Quantification
-
-\* Wind Regime Impact Assessment
-
-\* Business-Oriented Metrics
-
-
-
-\### Data Visualization
-
-
-
-\* Technical Reporting
-
-\* Executive Reporting
-
-\* Interactive Dashboard Development
-
-\* Scientific Visualization
-
-
-
-\---
-
-
-
-\## Project Architecture
-
-
-
-```text
+================================================================
+ Project Architecture
 
 Raw Wind Measurements
 
-&#x20;       │
-
-&#x20;       ▼
+      │
+      ▼
 
 ETL Pipeline
 
-&#x20;       │
-
-&#x20;       ▼
+      │
+      ▼
 
 Data Quality Control
 
-&#x20;       │
-
-&#x20;       ▼
+      │
+      ▼
 
 Wind Resource Assessment
 
-&#x20;       │
+      │
+      ▼
 
-&#x20;       ▼
 
 Feature Engineering
 
-&#x20;       │
-
-&#x20;       ▼
+      │
+      ▼
 
 Machine Learning Models
 
-&#x20;       │
+      │
+      ▼
 
-&#x20;       ▼
 
 Energy Impact Evaluation
 
-&#x20;       │
-
-&#x20;       ▼
+      │
+      ▼
 
 Interactive Dashboard
 
-```
 
 
-
-\---
-
-
-
-\## Key Results
+==============================================================
+Key Results
 
 
-
-\### Forecasting Performance
-
-
+Forecasting Performance
 
 The forecasting framework was evaluated using a strict temporal validation strategy.
 
@@ -372,176 +295,110 @@ The forecasting framework was evaluated using a strict temporal validation strat
 
 Models evaluated:
 
+* Persistence Baseline
 
+* Ridge Regression
 
-\* Persistence Baseline
-
-\* Ridge Regression
-
-\* Random Forest Regression
+* Random Forest Regression
 
 
 
 Performance was assessed using:
 
+* RMSE
 
+* MAE
 
-\* RMSE
+* R²
 
-\* MAE
-
-\* R²
-
-\* Skill Score
+* Skill Score
 
 
 
-\### Energy Impact Assessment
-
+ Energy Impact Assessment
 
 
 Forecast outputs were translated into energy estimates through a turbine power curve model, enabling evaluation of:
 
+* Annual Energy Production (AEP)
+
+* Energy Forecast Error
+
+* Capacity Factor Impact
+
+* Regime-Based Performance
 
 
-\* Annual Energy Production (AEP)
-
-\* Energy Forecast Error
-
-\* Capacity Factor Impact
-
-\* Regime-Based Performance
-
-
-
-\### Engineering Outcome
-
-
+ Engineering Outcome
 
 The analysis demonstrates that improvements in wind speed forecasting can produce measurable reductions in energy estimation error, providing a stronger basis for energy-related decision making.
 
+ Example Results
 
 
-\---
+Model Comparison
 
 
+[Model Comparison](assets/6.5\_comparacion\_modelos.png)
 
-\## Example Results
+Energy Accumulation
 
+[Energy Accumulation](assets/7.2\_energia\_acumulada.png)
 
 
-\### Model Comparison
+ Wind Regime Analysis
 
+[Wind Regime Analysis](assets/7.4\_analisis\_regimenes.png)
 
+Business Metrics
 
-!\[Model Comparison](assets/6.5\_comparacion\_modelos.png)
+[Business Metrics](assets/7.5\_metricas\_clave.png)
 
+================================================================= 
+Technologies
 
+ Programming
 
-\### Energy Accumulation
+* Python
 
+ Data Processing
 
+* Pandas
 
-!\[Energy Accumulation](assets/7.2\_energia\_acumulada.png)
+* NumPy
 
+ Machine Learning
 
+* Scikit-Learn
 
-\### Wind Regime Analysis
+Visualization
 
+* Matplotlib
 
+* Streamlit
 
-!\[Wind Regime Analysis](assets/7.4\_analisis\_regimenes.png)
+ Storage
 
+* CSV
 
+* Parquet
 
-\### Business Metrics
+* JSON
 
+====================================================================
+ Development Tools
 
+* Git
 
-!\[Business Metrics](assets/7.5\_metricas\_clave.png)
+* GitHub
 
+* VS Code
 
 
-\---
+ Repository Structure
 
-
-
-\## Technologies
-
-
-
-\### Programming
-
-
-
-\* Python
-
-
-
-\### Data Processing
-
-
-
-\* Pandas
-
-\* NumPy
-
-
-
-\### Machine Learning
-
-
-
-\* Scikit-Learn
-
-
-
-\### Visualization
-
-
-
-\* Matplotlib
-
-\* Streamlit
-
-
-
-\### Storage
-
-
-
-\* CSV
-
-\* Parquet
-
-\* JSON
-
-
-
-\### Development Tools
-
-
-
-\* Git
-
-\* GitHub
-
-\* VS Code
-
-
-
-\---
-
-
-
-\## Repository Structure
-
-
-
-```text
 
 17-avatar-mlv1/
-
 
 
 ├── src/
@@ -576,24 +433,12 @@ The analysis demonstrates that improvements in wind speed forecasting can produc
 
 └── README.md
 
-```
-
-
-
-\---
-
-
-
-\## Dashboard
-
-
+ Dashboard
 
 The project includes an interactive Streamlit dashboard designed to communicate results to both technical and business audiences.
 
 
-
 Dashboard sections:
-
 
 
 1\. Executive Summary
@@ -609,93 +454,48 @@ Dashboard sections:
 6\. Decision Support
 
 
+ Reproducibility
 
-\---
-
-
-
-\## Reproducibility
-
-
-
-\### Run Complete Workflow
-
-
-
-```bash
+ Run Complete Workflow
 
 python run\_project.py --all
 
-```
+ Individual Modules
 
-
-
-\### Individual Modules
-
-
-
-```bash
-
-\# ETL Pipeline
+ ETL Pipeline
 
 python run\_project.py --etl
 
-
-
-\# Exploratory Analysis
+Exploratory Analysis
 
 python run\_project.py --eda
 
-
-
-\# Machine Learning
+ Machine Learning
 
 python run\_project.py --ml
 
-
-
-\# Dashboard
+Dashboard
 
 python run\_project.py --dashboard
 
-
-
-\# Full Pipeline
+ Full Pipeline
 
 python run\_project.py --pipeline
 
-```
 
-
-
-\---
-
-
-
-\## Key Takeaway
-
+====================================================================
+ Key Takeaway
 
 
 This project demonstrates how an end-to-end analytics workflow can transform raw meteorological measurements into energy-oriented insights by combining data engineering, wind resource assessment, machine learning forecasting, and energy impact evaluation.
-
 
 
 The focus is not only on predictive accuracy, but on understanding the practical implications of forecast errors in terms of energy production and engineering decision-making.
 
 
 
-\---
-
-
-
-\## Disclaimer
-
-
-
+ Disclaimer
 The original raw datasets are not included in this repository.
-
-
-
 Only source code, selected visualizations, generated reports, and reproducible analytical components are provided for educational and portfolio purposes.
 
 
