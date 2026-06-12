@@ -1,0 +1,26 @@
+# ==================== IGNORAR DATOS CRUDOS ====================
+data/raw_ITI/
+data/raw_UNI/
+
+# Ignorar casi todo dentro de data (excepto lo que queremos)
+data/**
+!data/gold/
+!data/gold/wind_master_10min_report.txt
+!data/gold/**/tablas/
+!data/gold/**/reportes/
+!data/gold/**/eda/**/capitulo_0_report/
+
+# Ignorar archivos grandes
+*.parquet
+*.joblib
+*.pkl
+*.xlsx
+models/
+logs/
+
+# Temporales
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.pyc
+Untitled.ipynb
